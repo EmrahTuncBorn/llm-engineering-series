@@ -135,6 +135,8 @@ The projects started during a software engineering internship (August 2026)
 and were later refactored for publication. My background is in differential
 geometry (MS and PhD), which is why the embedding sections lean on geometry.
 
+The work was carried out with the help of Claude, Anthropic's AI assistant.
+
 ## License
 
 [MIT](LICENSE)

@@ -80,6 +80,8 @@ Projeler bir yazılım mühendisliği stajı sırasında (Ağustos 2026) başlad
 yayın için yeniden düzenlendi. Diferansiyel geometri (yüksek lisans ve
 doktora) geçmişim, embedding bölümlerinin geometriye yaslanmasının nedeni.
 
+Çalışma, Anthropic'in yapay zekâ asistanı Claude'un yardımıyla yapıldı.
+
 Proje bazında ayrıntılı dokümantasyon İngilizcedir.
 
 ## Lisans

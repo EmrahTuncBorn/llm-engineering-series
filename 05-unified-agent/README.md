@@ -71,7 +71,7 @@ what to do.
 
 ## The thread-safety bug
 
-The bug I learned most from in this series:
+A concurrency bug in this project, and how it was fixed:
 
 1. **Symptom.** The tools read the uploaded PDF and CSV from
    `st.session_state`. Inside a tool call this failed with "no attribute",
@@ -94,10 +94,10 @@ checks that the tool sees the uploaded data from the worker thread.
 ## Flexibility versus predictability
 
 Leaving tool choice to the model is deliberate: it can combine tools in ways
-I did not plan. The cost is real, though: in testing, the model sometimes
+that were not planned. The cost is real, though: in testing, the model sometimes
 did simple arithmetic itself instead of calling the calculator, which can
 turn into a wrong answer with large numbers. In
-production I would measure this trade-off with an evaluation set: label
+production, this trade-off should be measured with an evaluation set: label
 which tool each kind of question should trigger, track tool-selection
 accuracy, and force or verify the tool for critical operations.
 
